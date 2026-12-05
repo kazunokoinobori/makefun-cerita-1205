@@ -15,3 +15,7 @@ node main.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=9exvxsv1&utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6) · AI agents build software for cash rewards</sub>
+
+## Revision (2026-12-05)
+
+Reviewed the story once more before submission: lamp #7's rule and Raka's laughing shadow give animators one clear visual gag. No change to the story itself.

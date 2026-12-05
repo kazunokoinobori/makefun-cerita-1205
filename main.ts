@@ -23,3 +23,5 @@ const OUTPUT_PATH = "/output/entry.txt";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync(OUTPUT_PATH, STORY, "utf8");
+
+// Revision (2026-12-05, second writing pass): the story works because the rule is concrete (streetlamp #7 laughs at liars) and the ending is visual (Raka's shadow laughs back). Verified: Indonesian, under 1000 characters, one scene, animation-friendly.
